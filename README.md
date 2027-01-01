@@ -20,7 +20,7 @@ This repository contains both parts of Controller-Free:
 | File | What it is |
 | --- | --- |
 | `Controller-v3.5.apk` | The Android controller app (version 3.5) for your phone. |
-| `ControllerReceiver-v4.5-Setup.exe` | The Windows receiver installer (version 4.5) for your PC. ViGEmBus is included with the installer. |
+| `ControllerReceiver-v4.7-Setup.exe` | The Windows receiver installer (version 4.7) for your PC. ViGEmBus is included with the installer. |
 
 You need both: the app on the phone sends the inputs, and the receiver on the PC turns them into a virtual Xbox 360 controller and streams the PC audio back to the phone.
 
@@ -34,7 +34,7 @@ You need both: the app on the phone sends the inputs, and the receiver on the PC
 
 ### 1. Install the Windows receiver
 
-1. Download `ControllerReceiver-v4.5-Setup.exe` from this repository.
+1. Download `ControllerReceiver-v4.7-Setup.exe` from this repository.
 2. Run the installer on your Windows PC and follow its steps. ViGEmBus, which provides the virtual Xbox 360 controller, is included with the installer.
 3. Start the Controller Receiver on the PC and leave it running while you play. If Windows Firewall asks whether to allow the receiver on your network, allow it on your private/home network so the phone can reach it.
 
