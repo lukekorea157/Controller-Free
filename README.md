@@ -24,6 +24,15 @@ This repository contains both parts of Controller-Free:
 
 You need both: the app on the phone sends the inputs, and the receiver on the PC turns them into a virtual Xbox 360 controller and streams the PC audio back to the phone.
 
+### SHA256 hashes (v1.0)
+
+You can verify that your downloads are the original v1.0 files by checking their SHA256 hashes:
+
+- `Controller-v3.5.apk` — `58c6c027af383c064adef3752a8d227f366fe32c31dd68bfce40de0f092b365a`
+- `ControllerReceiver-v4.7-Setup.exe` — `22d8f2ce2778bf1f5c209be016e1539f782b2d4990a5fd841c2642c54a253e6d`
+
+On Windows, run `certutil -hashfile <file> SHA256` in Command Prompt or PowerShell and compare the result with the hash above.
+
 ## Requirements
 
 - An Android phone
@@ -35,7 +44,7 @@ You need both: the app on the phone sends the inputs, and the receiver on the PC
 ### 1. Install the Windows receiver
 
 1. Download `ControllerReceiver-v4.7-Setup.exe` from this repository.
-2. Run the installer on your Windows PC and follow its steps. ViGEmBus, which provides the virtual Xbox 360 controller, is included with the installer.
+2. Run the installer on your Windows PC. If Windows SmartScreen shows a "Windows protected your PC" message, click **More info**, then **Run anyway** to continue. Then follow the installer's steps. ViGEmBus, which provides the virtual Xbox 360 controller, is included with the installer.
 3. Start the Controller Receiver on the PC and leave it running while you play. If Windows Firewall asks whether to allow the receiver on your network, allow it on your private/home network so the phone can reach it.
 
 ### 2. Install the Android app
@@ -54,7 +63,7 @@ You need both: the app on the phone sends the inputs, and the receiver on the PC
 
 - **The phone cannot find or connect to the PC:** Check that both devices are on the same Wi-Fi network, that the receiver is running on the PC, and that Windows Firewall is not blocking the receiver on your private network.
 - **The game does not respond to the phone:** Make sure the receiver is running and connected before or while starting the game, and that the game supports an Xbox 360 controller.
-- **No audio on the phone:** Confirm the phone is connected to the receiver and that audio is playing on the PC.
+- **No audio on the phone:** PC audio must be turned **ON** in the phone app's **CONFIG** — if it is off there, the receiver will say audio is **OFF** and no sound will stream to the phone. Also confirm the phone is connected to the receiver and that audio is playing on the PC.
 
 ## Credits
 
