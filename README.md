@@ -19,16 +19,18 @@ This repository contains both parts of Controller-Free:
 
 | File | What it is |
 | --- | --- |
-| `Controller-v3.5.apk` | The Android controller app (version 3.5) for your phone. |
+| `Controller-v3.6.apk` | The Android controller app (version 3.6) for your phone. |
 | `ControllerReceiver-v4.7-Setup.exe` | The Windows receiver installer (version 4.7) for your PC. ViGEmBus is included with the installer. |
 
 You need both: the app on the phone sends the inputs, and the receiver on the PC turns them into a virtual Xbox 360 controller and streams the PC audio back to the phone.
 
-### SHA256 hashes (v1.0)
+**v3.6 bug fix:** v3.6 fixes a layout scaling bug where controls could appear giant and overlapping after resume/rotation and needed a force close; layout now recomputes after the window settles and validates saved geometry.
 
-You can verify that your downloads are the original v1.0 files by checking their SHA256 hashes:
+### SHA256 hashes (v1.1)
 
-- `Controller-v3.5.apk` — `58c6c027af383c064adef3752a8d227f366fe32c31dd68bfce40de0f092b365a`
+You can verify that your downloads are the original v1.1 files by checking their SHA256 hashes:
+
+- `Controller-v3.6.apk` — `5fa7568690227b5c63bb23e8dbd07c0243abc385d145ff556fb2eaf75e08af53`
 - `ControllerReceiver-v4.7-Setup.exe` — `22d8f2ce2778bf1f5c209be016e1539f782b2d4990a5fd841c2642c54a253e6d`
 
 On Windows, run `certutil -hashfile <file> SHA256` in Command Prompt or PowerShell and compare the result with the hash above.
@@ -49,7 +51,7 @@ On Windows, run `certutil -hashfile <file> SHA256` in Command Prompt or PowerShe
 
 ### 2. Install the Android app
 
-1. Download `Controller-v3.5.apk` from this repository onto your Android phone.
+1. Download `Controller-v3.6.apk` from this repository onto your Android phone.
 2. Open the APK to install it. Android may ask you to allow installing apps from your browser or file manager; allow it for this install if prompted.
 3. Make sure the phone is connected to the same Wi-Fi network as the PC.
 
